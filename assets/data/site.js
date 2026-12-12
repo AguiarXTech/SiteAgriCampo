@@ -46,9 +46,9 @@ const siteLocal = {
   // Hero da home. Hoje o texto do hero está direto em index.html; manter em
   // sincronia com ele.
   hero: {
-    titulo: "Ajuda de verdade pra sua lavoura ou criação produzir mais",
+    titulo: "A força do conhecimento a serviço do produtor rural",
     subtitulo:
-      "Somos estudantes de Agronomia de São João Evangelista - MG. A gente vai até sua propriedade, vê o que precisa e ajuda a resolver, com preço justo.",
+      "Somos a Agricampo Jr, uma empresa júnior formada por estudantes de Agronomia, que une conhecimento acadêmico e prática para oferecer soluções acessíveis e contribuir com o desenvolvimento do agronegócio.",
     ctaPrimario: { rotulo: "Fale com a gente", href: "/contato.html" },
     ctaSecundario: { rotulo: "Ver o que a gente faz", href: "/servicos.html" },
     // imagem de fundo do hero
